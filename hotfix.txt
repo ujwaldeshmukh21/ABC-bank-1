@@ -1,1 +1,1 @@
-payment validation bug fixed 
+payment production bug fixed 
