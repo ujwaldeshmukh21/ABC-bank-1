@@ -1,0 +1,11 @@
+# Backend code owner
+/src/ @RohitPawar24
+
+# DevOps configuration owner
+/Dockerfile @RohitPawar24
+
+# Maven configuration owner
+/pom.xml @RohitPawar24
+
+# GitHub workflow owner
+/.github/ @RohitPawar24
