@@ -1,0 +1,3 @@
+ABC bank dashboard
+total customers: 100
+total transaction: 500
